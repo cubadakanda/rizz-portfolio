@@ -413,7 +413,7 @@ const siteByLang: Record<Lang, SiteConfig> = {
     email: "parisanapro@gmail.com",
     github: "https://github.com/cubadakanda",
     linkedin: "https://linkedin.com/in/parisanapro",
-    cvUrl: "https://www.canva.com/d/WoKWLxyT1dXxcTH",
+    cvUrl: "/cv/CV-Parisan-Apro.pdf",
   },
   en: {
     name: "Parisan Apro",
@@ -437,7 +437,7 @@ const siteByLang: Record<Lang, SiteConfig> = {
     email: "parisanapro@gmail.com",
     github: "https://github.com/cubadakanda",
     linkedin: "https://linkedin.com/in/parisanapro",
-    cvUrl: "https://www.canva.com/d/WoKWLxyT1dXxcTH",
+    cvUrl: "/cv/CV-Parisan-Apro.pdf",
   },
 };
 

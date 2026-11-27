@@ -125,6 +125,16 @@ export function HeroSection() {
                 <MessageCircle className="h-3.5 w-3.5" />
                 <span>WhatsApp</span>
               </a>
+              <span className="text-blue-400/40">•</span>
+              <a
+                href={site.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-cyan-300 hover:text-cyan-200 transition flex items-center gap-1"
+              >
+                <span>CV (PDF)</span>
+                <ArrowUpRight className="h-3 w-3" />
+              </a>
             </div>
           </motion.div>
         </div>
